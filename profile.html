@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль - ЖКХ Онлайн</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">ЖКХ Онлайн</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="profile.html" class="active">Профиль</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__user">
+                <span class="user-greeting">Александр</span>
+                <div class="user-avatar">А</div>
+            </div>
+            
+            <button class="header__burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Профиль</h1>
+            
+            <div class="profile-grid">
+                <!-- Личная информация -->
+                <div class="profile-card">
+                    <h2>Личная информация</h2>
+                    
+                    <div class="profile-avatar-large">А</div>
+                    
+                    <div class="info-row">
+                        <span class="info-label">ФИО:</span>
+                        <span class="info-value">Александр Петров</span>
+                    </div>
+                    
+                    <div class="info-row">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value">alexandr@mail.ru</span>
+                    </div>
+                    
+                    <div class="info-row">
+                        <span class="info-label">Телефон:</span>
+                        <span class="info-value">+7 (999) 123-45-67</span>
+                    </div>
+                    
+                    <div class="info-row">
+                        <span class="info-label">Адрес:</span>
+                        <span class="info-value">ул. Ленина, д. 10, кв. 25</span>
+                    </div>
+                    
+                    <button class="btn-edit">Редактировать</button>
+                </div>
+                
+                <!-- Мои счета -->
+                <div class="profile-card">
+                    <h2>Мои счета</h2>
+                    
+                    <div class="account-item">
+                        <div class="account-icon water">💧</div>
+                        <div class="account-details">
+                            <div class="account-name">Вода</div>
+                            <div class="account-number">Лицевой счет 123456</div>
+                        </div>
+                        <div class="account-status">Активен</div>
+                    </div>
+                    
+                    <div class="account-item">
+                        <div class="account-icon electricity">⚡</div>
+                        <div class="account-details">
+                            <div class="account-name">Электроэнергия</div>
+                            <div class="account-number">Лицевой счет 789012</div>
+                        </div>
+                        <div class="account-status">Активен</div>
+                    </div>
+                    
+                    <div class="account-item">
+                        <div class="account-icon gas">🔥</div>
+                        <div class="account-details">
+                            <div class="account-name">Газ</div>
+                            <div class="account-number">Лицевой счет 345678</div>
+                        </div>
+                        <div class="account-status">Активен</div>
+                    </div>
+                    
+                    <button class="btn-add-account">+ Добавить счет</button>
+                </div>
+                
+                <!-- Сохраненные карты -->
+                <div class="profile-card">
+                    <h2>Сохраненные карты</h2>
+                    
+                    <div class="card-item">
+                        <div class="card-type">💳 Visa</div>
+                        <div class="card-number">•••• 1111</div>
+                        <div class="card-expires">12/25</div>
+                        <div class="card-default">Основная</div>
+                    </div>
+                    
+                    <div class="card-item">
+                        <div class="card-type">💳 Mastercard</div>
+                        <div class="card-number">•••• 2222</div>
+                        <div class="card-expires">10/24</div>
+                    </div>
+                    
+                    <button class="btn-add-card">+ Добавить карту</button>
+                </div>
+                
+                <!-- Настройки уведомлений -->
+                <div class="profile-card">
+                    <h2>Настройки уведомлений</h2>
+                    
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                        <span class="setting-label">Напоминания об оплате</span>
+                    </div>
+                    
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                        <span class="setting-label">Уведомления о новых показаниях</span>
+                    </div>
+                    
+                    <div class="setting-item">
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                        <span class="setting-label">Новости компании</span>
+                    </div>
+                    
+                    <button class="btn-save-settings">Сохранить настройки</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h4>ЖКХ Онлайн</h4>
+                    <p>Управляющая компания</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Контакты</h4>
+                    <p>+7 (812) 123-45-67</p>
+                    <p>info@zhkh-online.ru</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Режим работы</h4>
+                    <p>Пн-Пт: 9:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

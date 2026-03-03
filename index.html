@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЖКХ Онлайн - Главная</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">ЖКХ Онлайн</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="profile.html">Профиль</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__user">
+                <span class="user-greeting">Александр</span>
+                <div class="user-avatar">А</div>
+            </div>
+            
+            <button class="header__burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Текущая задолженность</h1>
+            
+            <section class="total-debt">
+                <div class="total-card">
+                    <span class="total-label">Общая задолженность:</span>
+                    <span class="total-amount">2 215,90 ₽</span>
+                </div>
+            </section>
+            
+            <section class="debt-section">
+                <!-- Карточка долга Вода -->
+                <div class="debt-card">
+                    <div class="debt-header">
+                        <div class="service-icon water">💧</div>
+                        <div class="service-info">
+                            <h3>Вода</h3>
+                            <p class="account">Лицевой счет 123456</p>
+                        </div>
+                    </div>
+                    <div class="debt-body">
+                        <div class="debt-amount">525,40 ₽</div>
+                    </div>
+                    <div class="debt-footer">
+                        <button class="btn-pay" onclick="location.href='success.html'">Оплатить</button>
+                    </div>
+                </div>
+
+                <!-- Карточка долга Электроэнергия -->
+                <div class="debt-card">
+                    <div class="debt-header">
+                        <div class="service-icon electricity">⚡</div>
+                        <div class="service-info">
+                            <h3>Электроэнергия</h3>
+                            <p class="account">Лицевой счет 789012</p>
+                        </div>
+                    </div>
+                    <div class="debt-body">
+                        <div class="debt-amount">1 240,50 ₽</div>
+                    </div>
+                    <div class="debt-footer">
+                        <button class="btn-pay" onclick="location.href='success.html'">Оплатить</button>
+                    </div>
+                </div>
+
+                <!-- Карточка долга Газ -->
+                <div class="debt-card">
+                    <div class="debt-header">
+                        <div class="service-icon gas">🔥</div>
+                        <div class="service-info">
+                            <h3>Газ</h3>
+                            <p class="account">Лицевой счет 345678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="debt-body">
+                        <div class="debt-amount">450,00 ₽</div>
+                    </div>
+                    <div class="debt-footer">
+                        <button class="btn-pay" onclick="location.href='success.html'">Оплатить</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h4>ЖКХ Онлайн</h4>
+                    <p>Управляющая компания</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Контакты</h4>
+                    <p>+7 (812) 123-45-67</p>
+                    <p>info@zhkh-online.ru</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Режим работы</h4>
+                    <p>Пн-Пт: 9:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

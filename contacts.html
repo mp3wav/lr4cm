@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - ЖКХ Онлайн</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">ЖКХ Онлайн</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="profile.html">Личный кабинет</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__user">
+                <span class="user-greeting">Александр</span>
+                <div class="user-avatar">А</div>
+            </div>
+            
+            <button class="header__burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Контакты</h1>
+            
+            <div class="contacts-grid">
+                <div class="contacts-info-card">
+                    <h2>Наш офис</h2>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <strong>Адрес:</strong>
+                            <p>г. Санкт-Петербург, ул. Ленина, д. 10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <strong>Телефон:</strong>
+                            <p>+7 (812) 123-45-67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <strong>Email:</strong>
+                            <p>info@zhkh-online.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div class="info-content">
+                            <strong>Режим работы:</strong>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                            <p>Сб-Вс: выходной</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📱</a>
+                    </div>
+                </div>
+                
+                <div class="contacts-map-card">
+                    <h2>Карта проезда</h2>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.603625300282!2d30.314865316096!3d59.938794181876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310b4b20e4c5%3A0x5c3b3e8e3e3e3e3e!2z0J3QtdCy0YHQutC40Lkg0L_RgC4sIDEwLCDQodCw0L3QutGCLdCf0LXRgtC10YDQsdGD0YDQsywg0KDQvtGB0YHQuNGPLCAxOTAwMDA!5e0!3m2!1sru!2sru!4v1620000000000!5m2!1sru!2sru" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <section class="feedback-form">
+                <h2>Напишите нам</h2>
+                
+                <form id="feedbackForm">
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="name">Ваше имя:</label>
+                            <input type="text" id="name" placeholder="Иван Иванов" required>
+                        </div>
+                        
+                        <div class="form-group half">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="ivan@example.ru" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" rows="5" placeholder="Введите ваше сообщение..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="agree" checked>
+                        <label for="agree">Я согласен на обработку персональных данных</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Отправить сообщение</button>
+                </form>
+                
+                <div id="feedbackMessage" class="form-message"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h4>ЖКХ Онлайн</h4>
+                    <p>Управляющая компания</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Контакты</h4>
+                    <p>+7 (812) 123-45-67</p>
+                    <p>info@zhkh-online.ru</p>
+                    <p>СПб, ул. Ленина, д. 10</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Режим работы</h4>
+                    <p>Пн-Пт: 9:00 - 18:00</p>
+                    <p>Сб-Вс: выходной</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата успешна - ЖКХ Онлайн</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">ЖКХ Онлайн</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="profile.html">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__user">
+                <span class="user-greeting">Александр</span>
+                <div class="user-avatar">А</div>
+            </div>
+            
+            <button class="header__burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="success-screen">
+                <div class="success-animation">
+                    <div class="success-circle">
+                        <div class="success-checkmark"></div>
+                    </div>
+                    <div class="pulse-ring"></div>
+                    <div class="confetti">
+                        <span class="dot blue"></span>
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot pink"></span>
+                        <span class="dot green"></span>
+                    </div>
+                </div>
+                
+                <h1 class="success-title">Оплата прошла успешно!</h1>
+                <p class="success-subtitle">Ваш платеж обработан</p>
+                
+                <div class="payment-details-card">
+                    <h2>Детали платежа</h2>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Услуга:</span>
+                        <span class="details-value">Холодное водоснабжение</span>
+                    </div>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Сумма:</span>
+                        <span class="details-value amount">525,40 ₽</span>
+                    </div>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Дата:</span>
+                        <span class="details-value">15 марта 2026</span>
+                    </div>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Время:</span>
+                        <span class="details-value">14:23</span>
+                    </div>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Карта:</span>
+                        <span class="details-value">Visa •••• 1111</span>
+                    </div>
+                    
+                    <div class="details-row">
+                        <span class="details-label">Квитанция:</span>
+                        <span class="details-value">№ 123456789</span>
+                    </div>
+                </div>
+                
+                <div class="receipt-info">
+                    <span class="receipt-icon">📧</span>
+                    <span>Чек отправлен на почту alexandr@mail.ru</span>
+                </div>
+                
+                <div class="success-actions">
+                    <a href="index.html" class="btn-primary">Вернуться на главную</a>
+                    <button class="btn-secondary" onclick="window.print()">Скачать чек</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <div class="footer__column">
+                    <h4>ЖКХ Онлайн</h4>
+                    <p>Управляющая компания</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Контакты</h4>
+                    <p>+7 (812) 123-45-67</p>
+                    <p>info@zhkh-online.ru</p>
+                    <p>СПб, ул. Ленина, д. 10</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Режим работы</h4>
+                    <p>Пн-Пт: 9:00 - 18:00</p>
+                    <p>Сб-Вс: выходной</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
